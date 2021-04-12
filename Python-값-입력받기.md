@@ -1,6 +1,14 @@
 import sys  
 input = sys.stdin.readline  
-  
+
+***
+
+#문자열 입력
+string = input()
+print(string)
+
+***
+
 ### 정수 입력  
 n = int(input())  
 print(n)  
