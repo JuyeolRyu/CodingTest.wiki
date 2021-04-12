@@ -3,9 +3,9 @@ input = sys.stdin.readline
 
 ***
 
-#문자열 입력
-string = input()
-print(string)
+#문자열 입력  
+string = input()  
+print(string)  
 
 ***
 
