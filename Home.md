@@ -1,1 +1,1 @@
-Welcome to the CodingTest wiki!
+# **Welcome to the CodingTest wiki!**
