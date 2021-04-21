@@ -19,4 +19,6 @@
 > 8. 목표 노드가 아니라면 현재 노드와 연결된 노드의 위상을 줄여주고 dp 값을 경신한다.
 > 9. 만약 다음 노드의 위상이 0이라면 큐에 넣어준다.
 
-* https://www.acmicpc.net/problem/1516 
+* https://www.acmicpc.net/problem/1516
+* https://www.acmicpc.net/problem/2252
+* https://www.acmicpc.net/problem/3665
