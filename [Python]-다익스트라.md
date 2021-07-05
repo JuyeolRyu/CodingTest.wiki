@@ -1,5 +1,4 @@
 '''python
-#다익스트라
 import sys
 import heapq
 from collections import defaultdict
@@ -27,8 +26,7 @@ def dijk(g,s):
                 dist[ne_node] = cost
                 heapq.heappush(q,[cost,ne_node])
     return dist
-        
-#input value
+
 n,e = map(int,input().split())
 graph = defaultdict(list)
 
