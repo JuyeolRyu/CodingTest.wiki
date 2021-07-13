@@ -17,15 +17,17 @@
 ```python
 #그래프의 root를 찾는다.
 def find(x):
-  if x == parent[x]:
-    return x
-  x = find(parent[x])
-  return x
+  if x != parent[x]:
+      parent[x] = find(parent[x])
+  return parent[x]
 #두개의 그래프를 합친다.
 def union(x,y):
   x = find(x)
   y = find(y)
-  parent[x] = y
+  if x<y:
+      parent[y] = x
+  else:
+      parent[x] = y
 
 ans = 0
 graph = [[노드1,노드2,cost],[노드1,노드2,cost],[노드1,노드2,cost],...]
@@ -36,8 +38,10 @@ parent = [i for i in range(노드개수+1)]
 #탐색
 while graph:
   u,v,c = graph.pop(0)
+  #두개의 트리가 같은 root를 가지고 있는 경우 continue
   if find(u) == find(v):
     continue
+  #다른 루트를 가진다면 합쳐준다.
   else:
     union(u,v)
     ans += c
@@ -45,3 +49,4 @@ while graph:
 ### **4.Kruskal 알고리즘 문제**
 * https://www.acmicpc.net/problem/1197  
 * https://www.acmicpc.net/problem/1922  
+* https://www.acmicpc.net/problem/1647
