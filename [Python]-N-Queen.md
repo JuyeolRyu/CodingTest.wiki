@@ -2,9 +2,14 @@
 * N X N의 체스판에서 퀸N개가 서로 공격할수 없도록 배치하는 경우의 수를 구하는 알고리즘입니다.  
 * 같은 행,열,대각선에 다른 퀸이 없도록 배치해야 합니다.
 * 모든 경우의 수를 계산하면 시간이 너무 오래 걸리므로 백트래킹(Back-tracking) 방식으로 탐색해야 합니다.  
-![](https://commons.wikimedia.org/wiki/File:Eight-queens-animation.gif)
-(https://ko.wikipedia.org/wiki/%EC%97%AC%EB%8D%9F_%ED%80%B8_%EB%AC%B8%EC%A0%9C)
+
+
+
 >### **2. N-Queen 풀이 과정**
+<img width="30%" src="https://user-images.githubusercontent.com/49298852/137609780-084ddc5d-19ef-45d3-a2b8-836dcfc95749.gif"/>  
+  
+[ 👉이미지 출처](https://ko.wikipedia.org/wiki/%EC%97%AC%EB%8D%9F_%ED%80%B8_%EB%AC%B8%EC%A0%9C)  
+
 (1) 가장 먼저 각 행에 몇번째 열에 퀸을 놓았는지 판단하기 위한 리스트를 생성해 dfs()메소드에 넣어줍니다.
 ```Python
 #dfs(리스트,현재 행,n)
